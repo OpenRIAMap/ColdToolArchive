@@ -1,0 +1,2 @@
+# ColdToolAchieve
+用于以Releases形式存储Tool工具的过程数据和log
